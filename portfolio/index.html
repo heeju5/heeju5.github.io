@@ -485,6 +485,13 @@ figcaption small{display:block;font-weight:400;opacity:.7}
 @media print{.pg{break-before:page}.pg:first-child{break-before:auto}}
 .role-item ul{margin:10px 0 0;padding-left:18px;font-size:14px;line-height:1.7}
 .role-item li+li{margin-top:4px}
+#more{background:var(--frame)}
+#more .fold{background:#fff;border:0;border-radius:16px;padding:0 clamp(18px,2.4vw,28px);margin-bottom:12px;box-shadow:0 1px 0 rgba(0,0,0,.04)}
+#more .fold:last-of-type{border:0;margin-bottom:clamp(40px,5vw,64px)}
+#more .fold summary .circ{background:var(--lime);border-color:var(--lime);color:var(--lime-ink)}
+#more .fold[open]{box-shadow:inset 4px 0 0 var(--lime)}
+.tab-next button{background:var(--ink);color:#fff}
+.tab-next button:hover{background:var(--lime);color:var(--lime-ink);border-color:var(--lime)}
 </style>
 
 <header class="topbar">
