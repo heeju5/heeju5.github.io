@@ -492,7 +492,8 @@ figcaption small{display:block;font-weight:400;opacity:.7}
 #more .fold[open]{box-shadow:inset 4px 0 0 var(--lime)}
 .tab-next button{background:var(--ink);color:#fff}
 .tab-next button:hover{background:var(--lime);color:var(--lime-ink);border-color:var(--lime)}
-.gt{min-height:auto;aspect-ratio:16/9;display:flex;flex-direction:column}.gt .gt-grid{margin-block:auto;padding-block:clamp(32px,5vw,64px)}section[aria-labelledby="howTitle"]{background:var(--frame)}section[aria-labelledby="howTitle"] .how .circ{background:var(--lime);border-color:var(--lime);color:var(--lime-ink)}.nf .panel .label{background:var(--nf);color:#fff}p{text-wrap:pretty}.ab-contact{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:22px}.ab-side .ab-pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border:1px solid var(--lime);border-radius:30px;background:transparent;color:#fff;font:600 14px/1.2 inherit;font-family:inherit;cursor:pointer}.ab-side .ab-pill small{font:600 10px var(--f-mono);letter-spacing:.1em;color:var(--lime)}.ab-side .ab-pill:hover{background:var(--lime);color:var(--lime-ink)}.ab-side .ab-pill:hover small{color:var(--lime-ink)}.ab-me{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px;flex:none}.ab-me figcaption{font:700 15px/1 inherit;font-family:inherit;color:#fff;letter-spacing:.02em}.g2.cal2 .shot{aspect-ratio:1.64;overflow:hidden}.g2.cal2 .shot img{width:100%;height:100%;object-fit:cover;object-position:top left}.ab-side{display:flex;flex-direction:column}.ab-side .xp{display:flex;flex-direction:column;margin-top:auto;padding-top:28px;border-top:0}.ab-side .xp>div{padding:12px 0!important;border-left:0!important;border-top:1px solid #444}.ab-side .xp b{font-size:17px}.ab-side .xp p{font-size:12px;margin-top:4px}.ct-list .tg i.tb{background:#F0602B;color:#fff}.ct-list .tg i.to{background:#1C2E4A;color:#fff}.ct-list .tg i.ti{background:#2F6B4F;color:#fff}.ct-list .tg i.tp{background:#D9F26B;color:#1F2A00}</style>
+.gt{min-height:auto;aspect-ratio:16/9;display:flex;flex-direction:column}.gt .gt-grid{margin-block:auto;padding-block:clamp(32px,5vw,64px)}section[aria-labelledby="howTitle"]{background:var(--frame)}section[aria-labelledby="howTitle"] .how .circ{background:var(--lime);border-color:var(--lime);color:var(--lime-ink)}.nf .panel .label{background:var(--nf);color:#fff}p{text-wrap:pretty}.ab-contact{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:22px}.ab-side .ab-pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border:1px solid var(--lime);border-radius:30px;background:transparent;color:#fff;font:600 14px/1.2 inherit;font-family:inherit;cursor:pointer}.ab-side .ab-pill small{font:600 10px var(--f-mono);letter-spacing:.1em;color:var(--lime)}.ab-side .ab-pill:hover{background:var(--lime);color:var(--lime-ink)}.ab-side .ab-pill:hover small{color:var(--lime-ink)}.ab-me{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px;flex:none}.ab-me figcaption{font:700 15px/1 inherit;font-family:inherit;color:#fff;letter-spacing:.02em}.g2.cal2 .shot{aspect-ratio:1.64;overflow:hidden}.g2.cal2 .shot img{width:100%;height:100%;object-fit:cover;object-position:top left}.ab-side{display:flex;flex-direction:column}.ab-side .xp{display:flex;flex-direction:column;margin-top:auto;padding-top:28px;border-top:0}.ab-side .xp>div{padding:12px 0!important;border-left:0!important;border-top:1px solid #444}.ab-side .xp b{font-size:17px}.ab-side .xp p{font-size:12px;margin-top:4px}.ct-list .tg i.tb{background:#F0602B;color:#fff}.ct-list .tg i.to{background:#1C2E4A;color:#fff}.ct-list .tg i.ti{background:#2F6B4F;color:#fff}.ct-list .tg i.tp{background:#D9F26B;color:#1F2A00}.ystats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid currentColor;border-bottom:1px solid rgba(0,0,0,.15);margin-bottom:24px}.ystats>div{padding:18px 22px;display:flex;flex-direction:column;gap:8px}.ystats>div+div{border-left:1px solid rgba(0,0,0,.15)}.ystats>div:first-child{padding-left:0}.ystats b{font:400 clamp(26px,3vw,38px)/1 var(--f-ed);color:#F0602B}.ystats span{font-size:13px;opacity:.75}@media(max-width:640px){.ystats{grid-template-columns:1fr}.ystats>div{padding-left:0}.ystats>div+div{border-left:0;border-top:1px solid rgba(0,0,0,.15)}}
+</style>
 
 <header class="topbar">
   <div class="in">
@@ -636,11 +637,10 @@ figcaption small{display:block;font-weight:400;opacity:.7}
     <div class="pg"><span class="pg-no">01-3 · 활동보고서 등록 자동화</span>
     <div class="sec-title" style="margin-top:0"><span class="label" style="justify-self:start">OPERATION · AUTOMATION</span><h3>활동보고서 등록 자동화: 규칙 설계와 실제 화면 검증</h3><p>양식과 파일 형식이 제각각인 약 40개 단체의 월간 활동보고 등록을 혼자 맡아, 추출·등록 규칙과 검수 기준을 직접 세우고 <span style="white-space:nowrap">AI(Claude)로</span> 코드를 구현했습니다.<br>결과물은 로그가 아니라 실제 게시글과 원문으로 직접 확인했습니다.</p></div>
     <div class="steps" style="margin:6px 0 22px"><span>메일 접수</span><span>제목 · 본문 · 일정 · 사진 추출</span><span>자동 등록</span><span>게시글 직접 검수</span><span>명단 · 등록 · 메일함 3중 대조</span></div>
-    <div class="pa-stats" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;border-top:1px solid currentColor;padding-top:12px;margin-bottom:24px">
-      <div><b style="display:block;font:400 clamp(24px,2.8vw,34px)/1 var(--f-ed)">1주+ → 2~3일</b><span style="font-size:12px;opacity:.7">월간 등록 · 검수 소요</span></div>
-      <div><b style="display:block;font:400 clamp(24px,2.8vw,34px)/1 var(--f-ed)">약 40곳</b><span style="font-size:12px;opacity:.7">담당 단체</span></div>
-      <div><b style="display:block;font:400 clamp(24px,2.8vw,34px)/1 var(--f-ed)">51건</b><span style="font-size:12px;opacity:.7">2026년 10월분 처리</span></div>
-      <div><b style="display:block;font:400 clamp(24px,2.8vw,34px)/1 var(--f-ed)">약 500건</b><span style="font-size:12px;opacity:.7">활동 게시글 누적 등록</span></div>
+    <div class="pa-stats ystats">
+      <div><b>1주+ → 2~3일</b><span>월간 등록 · 검수 소요</span></div>
+      <div><b>약 40곳</b><span>담당 단체</span></div>
+      <div><b>약 500건</b><span>활동 게시글 누적 등록</span></div>
     </div>
     <div class="two" style="align-items:start">
       <div class="panel"><span class="label">실제 화면 · 원문 검증으로 결함 포착</span><ul class="list" style="margin-top:12px">
@@ -935,7 +935,7 @@ figcaption small{display:block;font-weight:400;opacity:.7}
       <div class="role-item me"><small>개발 · 본인 (AI 활용)</small><ul><li>Claude Code · Codex로 직접 개발</li><li>기획 의도 부합 여부 확인 후 범위를 좁혀 수정 · 복원</li></ul></div>
       <div class="role-item me"><small>UI 디자인 · 본인</small><ul><li>사용자 · 관리자 화면 직접 디자인</li><li>와이어프레임을 바탕으로 화면과 UI 다듬음</li></ul></div>
     </div>
-    <p class="note-bar">정식 오픈해 운영 중입니다.<br>아래 사례는 오픈 전 테스트 데이터로 검증한 내용이며, 이용 지표는 아직 정리하지 않았습니다.</p>
+    <a class="linkbtn" style="background:var(--jd)" href="https://ja-doit.com/" target="_blank" rel="noopener">운영 사이트 보기 ↗</a>
   </div>
 
   <div class="jd-dark sec pad">
