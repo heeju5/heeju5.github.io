@@ -492,7 +492,7 @@ figcaption small{display:block;font-weight:400;opacity:.7}
 #more .fold[open]{box-shadow:inset 4px 0 0 var(--lime)}
 .tab-next button{background:var(--ink);color:#fff}
 .tab-next button:hover{background:var(--lime);color:var(--lime-ink);border-color:var(--lime)}
-.gt{min-height:auto;aspect-ratio:16/9;display:flex;flex-direction:column}.gt .gt-grid{margin-block:auto;padding-block:clamp(32px,5vw,64px)}section[aria-labelledby="howTitle"]{background:var(--frame)}section[aria-labelledby="howTitle"] .how .circ{background:var(--lime);border-color:var(--lime);color:var(--lime-ink)}.nf .panel .label{background:var(--nf);color:#fff}p{text-wrap:pretty}.ab-side{display:flex;flex-direction:column}.ab-contact{margin-top:auto}@media (max-width:860px){.ab-contact{margin-top:20px}}</style>
+.gt{min-height:auto;aspect-ratio:16/9;display:flex;flex-direction:column}.gt .gt-grid{margin-block:auto;padding-block:clamp(32px,5vw,64px)}section[aria-labelledby="howTitle"]{background:var(--frame)}section[aria-labelledby="howTitle"] .how .circ{background:var(--lime);border-color:var(--lime);color:var(--lime-ink)}.nf .panel .label{background:var(--nf);color:#fff}p{text-wrap:pretty}.ab-contact{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:22px}.ab-side .ab-pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border:1px solid var(--lime);border-radius:30px;background:transparent;color:#fff;font:600 14px/1.2 inherit;font-family:inherit;cursor:pointer}.ab-side .ab-pill small{font:600 10px var(--f-mono);letter-spacing:.1em;color:var(--lime)}.ab-side .ab-pill:hover{background:var(--lime);color:var(--lime-ink)}.ab-side .ab-pill:hover small{color:var(--lime-ink)}</style>
 
 <header class="topbar">
   <div class="in">
@@ -547,9 +547,9 @@ figcaption small{display:block;font-weight:400;opacity:.7}
   <div class="ab-grid">
     <div class="ab-side">
       <span class="ed-h">Pro-<br>file</span>
-      <div class="ab-info ab-contact">
-        <div><small>EMAIL</small><span id="em1">heeju4763@gmail.com</span><button class="copy" type="button" data-copy="heeju4763@gmail.com">COPY</button></div>
-        <div><small>PHONE</small><span>010-8625-6928</span><button class="copy" type="button" data-copy="010-8625-6928">COPY</button></div>
+      <div class="ab-contact">
+        <button class="copy ab-pill" type="button" data-copy="heeju4763@gmail.com"><small>EMAIL</small>heeju4763@gmail.com</button>
+        <button class="copy ab-pill" type="button" data-copy="010-8625-6928"><small>PHONE</small>010-8625-6928</button>
       </div>
     </div>
     <div class="ab-txt">
@@ -1155,9 +1155,9 @@ figcaption small{display:block;font-weight:400;opacity:.7}
 
   document.querySelectorAll('.copy').forEach(function(b){
     b.addEventListener('click',function(){
-      var t=b.getAttribute('data-copy');
-      var done=function(){b.textContent='COPIED';setTimeout(function(){b.textContent='COPY'},1400)};
-      var fallback=function(){var s=b.previousElementSibling;if(!s)return;var r=document.createRange();r.selectNodeContents(s);var sel=getSelection();sel.removeAllRanges();sel.addRange(r);b.textContent='SELECTED';setTimeout(function(){b.textContent='COPY'},1400)};
+      var t=b.getAttribute('data-copy');var o=b.innerHTML;
+      var done=function(){b.textContent='COPIED';setTimeout(function(){b.innerHTML=o},1400)};
+      var fallback=function(){var s=b.previousElementSibling;if(!s)return;var r=document.createRange();r.selectNodeContents(s);var sel=getSelection();sel.removeAllRanges();sel.addRange(r);b.textContent='SELECTED';setTimeout(function(){b.innerHTML=o},1400)};
       try{navigator.clipboard.writeText(t).then(done,fallback)}catch(e){fallback()}
     });
   });
